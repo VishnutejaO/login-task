@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: whitesmoke;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            width: 800px;
+            height: 500px;
+            margin: 40px auto;
+
+            background-color: white;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .left-section {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: plum;
+        }
+
+        .illustration {
+            width: 80%;
+            border-radius: 24px;
+        }
+
+        .right-section {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: semi-transparent white;
+        }
+
+        .form-box {
+            width: 80%;
+            text-align: left;
+        }
+
+        .small-text {
+            font-size: 12px;
+            color: grey;
+            margin:  8px ;
+        }
+
+        .right-align {
+            text-align: right;
+        }
+
+        h2 {
+            margin: 16px 0 4px 0;
+            font-size: 28px;
+            font-weight: 700;
+            color: black;
+        }
+
+        .welcome-msg {
+            color: grey;
+            margin-bottom: 24px;
+        }
+
+        form input {
+            width: 100%;
+            padding: 12px 10px;
+            margin-bottom: 12px;
+            border: 1px whitesmoke solid;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .recovery {
+            font-size: 12px;
+            color: blue;
+            float: right;
+            margin-bottom: 16px;
+            text-decoration: none;
+        }
+
+        .sign-in-btn {
+            width: 100%;
+            padding: 14px 0;
+            background-color: orangered;
+            color: white;
+            font-size: 17px;
+            border: none;
+            border-radius: 10px;
+
+            margin-bottom: 18px;
+            font-weight: 600;
+
+        }
+
+     
+
+        .divider {
+            width: 95%;
+            height: 1px;
+            background-color: whitegrey;
+            margin: 18px auto;
+        }
+
+        .social-icons {
+
+            margin-top: 10px;
+        }
+
+        .social-icons img {
+            width: 34px;
+            height: 34px;
+            background-color: white;
+            padding: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-section">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/009/368/914/small/3d-illustrations-computer-and-account-login-and-password-form-page-on-the-screen-sign-in-to-account-user-authorization-login-page-concept-username-password-fields-data-management-png.png"
+                alt="illustration" class="illustration">
+        </div>
+        <div class="right-section">
+            <div class="form-box">
+                <p class="small-text right-align">Not a member? <a href="#">Register now</a></p>
+                <h2>Hello Again!</h2>
+                <p class="welcome-msg">Welcome back, you've been missed!</p>
+                <form>
+                    <input type="text" placeholder="Enter username" required>
+                    <input type="password" placeholder="Password" required>
+                    <a href="#" class="recovery">Recovery Password</a>
+                    <button type="submit" class="sign-in-btn">Sign In</button>
+                </form>
+                <div class="divider"></div>
+                <p>Or continue with</p>
+                <div class="social-icons">
+                    <img src="https://icon2.cleanpng.com/20240216/yhs/transparent-google-logo-google-logo-with-colorful-letters-on-black-1710875297222.webp" alt="Google">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
